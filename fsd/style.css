@@ -1,0 +1,30 @@
+h1{
+color:green;
+text-align:center;
+text-decoration:underline;
+}
+h2{
+color:cyan;
+text-align:left;
+text-decoration:centre;
+}
+h3{
+color:pink;
+text-align:left;
+text-decoration:line through;
+}
+h4{
+color:blue;
+text-align:justify;
+text-decoration:underline;
+}
+h5{
+color:black;
+text-align:right;
+text-decoration:overline;
+}
+h6{
+color:voilet;
+text-align:left;
+text-decoration:line through;
+}
